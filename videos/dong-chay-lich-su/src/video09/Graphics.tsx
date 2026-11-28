@@ -119,7 +119,7 @@ export const VersusScene: React.FC<SceneProps> = ({v, marks}) => {
 	const rows: any[] = v.rows;
 	const mode = v.mode ?? 'sides';
 	const max = Math.max(...rows.flatMap((r) => [r.vn ?? 0, r.us ?? 0]), 1);
-	const BW = 1150;
+	const BW = 980;
 	const rowH = mode === 'sides' ? 250 : 190;
 	const top = (H - rows.length * rowH) / 2 + 40;
 	const Bar: React.FC<{val: number; c: string; st: number; y: number; pre?: string; note?: string}> = ({val, c, st, y, pre, note}) => {
