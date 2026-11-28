@@ -85,7 +85,7 @@ SHOTS = {
            {"type": "b52", "mode": "hero", "title": "Bộ Tư lệnh Không quân Chiến lược (SAC)", "sub": "Lúc đầu đã có người ngần ngại"}),
  26: {"type": "count", "title": "Trước tháng 11/1972", "items": [{"v": 0, "label": "B-52 bị hỏa lực đối phương phá hủy", "c": "us"}], "source": "Theo Không quân Mỹ"},
  27: {"type": "map", "view": "north", "title": "MIỀN BẮC VIỆT NAM", "sub": "Vị trí xấp xỉ",
-      "cam": [[0, 105.9, 19.7, 1.1], [1, 105.85, 20.9, 1.05]],
+      "cam": [[0, 105.9, 19.7, 1.1], [1, 105.9, 20.1, 0.85]],
       "layers": [pt(0, VINH, "Vinh", "boom", "vn", "22/11/1972: B-52 đầu tiên bị tên lửa bắn trúng"), pt(0, HANOI, "Hà Nội", "city", "gold"),
                  pt(0, HAIPHONG, "Hải Phòng", "city", "gold"), {"k": "sams", "at": 1, "pts": [[105.75, 21.12], [105.98, 21.05], [105.80, 20.93], [106.02, 21.18], [105.66, 21.0]], "r": 30}]},
  29: {"type": "redbook", "title": "“Sách đỏ”", "sub": "Tài liệu nghiên cứu cách đánh B-52 (theo báo Nhân Dân)",
